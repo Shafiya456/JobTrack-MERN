@@ -1,0 +1,72 @@
+/* Reusable component styles: buttons, form fields, alerts, badges, cards, states */
+
+/* ---- Button ---- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 10px 16px; border-radius: 8px; border: 1px solid transparent;
+  font-weight: 600; font-size: 0.9rem; text-decoration: none; transition: background 0.15s;
+}
+.btn:hover { text-decoration: none; }
+.btn:disabled { opacity: 0.6; cursor: not-allowed; }
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-primary:hover:not(:disabled) { background: var(--primary-hover); }
+.btn-secondary { background: var(--surface); color: var(--text); border-color: var(--border); }
+.btn-secondary:hover:not(:disabled) { background: var(--bg); }
+.btn-danger { background: var(--danger-solid); color: #fff; }
+.btn-danger:hover:not(:disabled) { filter: brightness(0.92); }
+.btn-block { width: 100%; }
+
+/* ---- Spinner ---- */
+.spinner {
+  width: 18px; height: 18px; border-radius: 50%;
+  border: 2px solid currentColor; border-right-color: transparent;
+  animation: spin 0.7s linear infinite;
+}
+.spinner-lg { width: 32px; height: 32px; border-width: 3px; color: var(--primary); }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ---- Form field ---- */
+.field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+.field label { font-weight: 600; font-size: 0.85rem; }
+.input-wrap { position: relative; }
+.input {
+  width: 100%; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px;
+  background: var(--surface); color: var(--text); font: inherit;
+}
+.input:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary-soft); }
+.input.has-error { border-color: var(--danger); }
+.input-wrap .input { padding-right: 42px; }
+.toggle-password {
+  position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
+  background: none; border: none; color: var(--muted); padding: 6px; display: flex;
+}
+.field-error { color: var(--danger); font-size: 0.8rem; }
+.field-hint { color: var(--muted); font-size: 0.8rem; }
+textarea.input { resize: vertical; }
+
+/* ---- Alert ---- */
+.alert {
+  display: flex; align-items: flex-start; gap: 10px; padding: 12px 14px;
+  border-radius: 8px; font-size: 0.9rem; margin-bottom: 16px;
+}
+.alert svg { flex-shrink: 0; margin-top: 2px; }
+.alert-error { background: var(--danger-soft); color: var(--danger); }
+.alert-success { background: var(--success-soft); color: var(--success); }
+
+/* ---- Status badge ---- */
+.badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 600; }
+.badge-applied { color: var(--status-applied); background: var(--status-applied-bg); }
+.badge-interview { color: var(--status-interview); background: var(--status-interview-bg); }
+.badge-offered { color: var(--status-offered); background: var(--status-offered-bg); }
+.badge-rejected { color: var(--status-rejected); background: var(--status-rejected-bg); }
+
+/* ---- Card ---- */
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); }
+.card-header { display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; border-bottom: 1px solid var(--border); }
+.card-body { padding: 20px; }
+
+/* ---- Centered states (loading / empty / error) ---- */
+.state-box { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 36px 20px; text-align: center; color: var(--muted); }
+.state-box h3 { color: var(--text); font-size: 1rem; }
+.state-icon { color: var(--muted); }
+.state-icon.error { color: var(--danger); }

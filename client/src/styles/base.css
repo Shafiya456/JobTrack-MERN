@@ -1,0 +1,81 @@
+/* Design tokens: every colour and size lives here so the theme is easy to change
+   (dark mode in a later phase only needs a second set of these variables). */
+:root {
+  --bg: #f5f7fb;
+  --surface: #ffffff;
+  --border: #e3e8ef;
+  --text: #1a2233;
+  --muted: #667085;
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --primary-soft: #eef2ff;
+  --link: #4f46e5; /* colour for links and highlighted text */
+  --danger: #dc2626;
+  --danger-soft: #fef2f2;
+  --danger-solid: #dc2626; /* background of delete buttons */
+  --success: #15803d;
+  --success-soft: #f0fdf4;
+  --radius: 10px;
+  --shadow: 0 1px 2px rgba(16, 24, 40, 0.06), 0 1px 3px rgba(16, 24, 40, 0.08);
+  --sidebar-width: 250px;
+  --header-height: 64px;
+
+  /* status colours (text, background) */
+  --status-applied: #1d4ed8;
+  --status-applied-bg: #dbeafe;
+  --status-interview: #b45309;
+  --status-interview-bg: #fef3c7;
+  --status-offered: #15803d;
+  --status-offered-bg: #dcfce7;
+  --status-rejected: #b91c1c;
+  --status-rejected-bg: #fee2e2;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+}
+
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: 1.5rem; }
+h2 { font-size: 1.1rem; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button { font: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+/* Dark theme: only the variables change, so every component follows automatically.
+   The attribute is set on <html> by ThemeContext (and by a tiny script in index.html). */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0f1420;
+  --surface: #171d2c;
+  --border: #2a3347;
+  --text: #e6e9f2;
+  --muted: #9aa4b8;
+  --primary: #6366f1;
+  --primary-hover: #7578f5;
+  --primary-soft: #252c52;
+  --link: #a5b4fc;
+  --danger: #f87171;
+  --danger-soft: #3a1d22;
+  --danger-solid: #dc2626;
+  --success: #4ade80;
+  --success-soft: #14301f;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 1px 3px rgba(0, 0, 0, 0.5);
+
+  --status-applied: #93c5fd;
+  --status-applied-bg: #1e3a5f;
+  --status-interview: #fcd34d;
+  --status-interview-bg: #4a3612;
+  --status-offered: #86efac;
+  --status-offered-bg: #14391f;
+  --status-rejected: #fca5a5;
+  --status-rejected-bg: #4a1d1d;
+}
