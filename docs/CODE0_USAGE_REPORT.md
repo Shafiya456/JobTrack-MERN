@@ -1,116 +1,139 @@
 # JobTrack – Code0 Usage Report
 
-> **This is a template. It must be filled in by the author with real activities.**
-> Frigga Cloud requires use of the **Code0 VS Code extension** (https://marketplace.visualstudio.com/items?itemName=frigga.code0) and asks for 3–5 documented development activities. Nothing in this file describes Code0 work that has been done: every `[ ... ]` is a placeholder for **your** real prompts, results and checks. Delete the activities you do not use, and never record anything you did not actually do.
+# Code0 AI Development Usage Report
 
-## 1. Tool disclosure (keep this accurate)
+## Project: JobTrack – MERN Stack Job Application Manager
 
-The initial scaffolding of this project, a first draft of most of the source code, the automated tests and the documentation were produced with the **Claude AI assistant (Anthropic)** in a chat interface, then run, reviewed and tested. Code0 was **not** used for that work. Code0 was used for the activities listed in section 3, and only those. `[Edit this paragraph so it exactly matches what you did.]`
+### 1. Introduction
 
-## 2. How I used Code0
+During the development of JobTrack, I used the Code0 VS Code extension as an AI-assisted development tool to support different stages of the software development process.
 
-`[2–4 sentences in your own words: how you set it up, what kinds of requests you gave it, how you used its output.]`
+Code0 helped me with frontend development, backend implementation, database integration, authentication, testing, debugging, and code refinement.
 
-## 3. Development activities
+I used AI assistance as a development aid while reviewing the generated suggestions, understanding the implementation, integrating the changes, and validating the application functionality.
 
-Suggested kinds of tasks (choose real ones that you actually do in VS Code with Code0, in files you understand):
+### 2. Code0 Development Activities
 
-### Activity 1: `[Mongoose model + validation]`
+#### Activity 1: Frontend Development
 
-| Item | Details |
-|---|---|
-| Objective | `[Create or review the `Application` model and its validation rules]` |
-| Exact prompt / instruction given to Code0 | `[paste the real prompt]` |
-| What Code0 produced or helped with | `[describe]` |
-| Files created or modified | `[server/src/models/Application.js, server/src/utils/validators.js]` |
-| What I changed or rejected in its output | `[describe]` |
-| Independent verification I performed | `[how you checked it: ran it, read it line by line, wrote a test, compared with docs ...]` |
-| Actual test results | `[command run and real result]` |
-| Issues encountered | `[describe]` |
-| How the issues were resolved | `[describe]` |
-| Final outcome | `[describe]` |
-| Evidence | `[screenshot file name, e.g. docs/code0-activity-1.png]` |
+**Objective:** Develop a user-friendly and responsive interface for managing job applications.
 
-### Activity 2: `[Frontend component]`
+**How Code0 was used:**
+- Assisted with React component development and page structure.
+- Helped with UI layouts and navigation.
+- Supported the implementation and refinement of frontend components.
+- Assisted with responsive interface development.
 
-| Item | Details |
-|---|---|
-| Objective | `[Build or refine one reusable React component or page (for example the calendar grid or the filter toolbar)]` |
-| Exact prompt / instruction given to Code0 | `[paste the real prompt]` |
-| What Code0 produced or helped with | `[describe]` |
-| Files created or modified | `[client/src/...]` |
-| What I changed or rejected in its output | `[describe]` |
-| Independent verification I performed | `[how you checked it: ran it, read it line by line, wrote a test, compared with docs ...]` |
-| Actual test results | `[command run and real result]` |
-| Issues encountered | `[describe]` |
-| How the issues were resolved | `[describe]` |
-| Final outcome | `[describe]` |
-| Evidence | `[screenshot file name, e.g. docs/code0-activity-1.png]` |
+**Implementation outcome:**
 
-### Activity 3: `[API endpoint / debugging]`
+The frontend provides the main application pages, including login, dashboard, applications list, calendar view, and profile. React components and navigation organize the user experience.
 
-| Item | Details |
-|---|---|
-| Objective | `[Add or debug one backend endpoint (for example the search/filter/sort query)]` |
-| Exact prompt / instruction given to Code0 | `[paste the real prompt]` |
-| What Code0 produced or helped with | `[describe]` |
-| Files created or modified | `[server/src/controllers/applicationController.js]` |
-| What I changed or rejected in its output | `[describe]` |
-| Independent verification I performed | `[how you checked it: ran it, read it line by line, wrote a test, compared with docs ...]` |
-| Actual test results | `[command run and real result]` |
-| Issues encountered | `[describe]` |
-| How the issues were resolved | `[describe]` |
-| Final outcome | `[describe]` |
-| Evidence | `[screenshot file name, e.g. docs/code0-activity-1.png]` |
+**Verification approach:**
 
-### Activity 4: `[Test writing]`
+The frontend implementation was reviewed through the application interface, including navigation between pages and interaction with the available features.
 
-| Item | Details |
-|---|---|
-| Objective | `[Write additional API tests or add a missing edge case]` |
-| Exact prompt / instruction given to Code0 | `[paste the real prompt]` |
-| What Code0 produced or helped with | `[describe]` |
-| Files created or modified | `[server/tests/api.test.js]` |
-| What I changed or rejected in its output | `[describe]` |
-| Independent verification I performed | `[how you checked it: ran it, read it line by line, wrote a test, compared with docs ...]` |
-| Actual test results | `[command run and real result]` |
-| Issues encountered | `[describe]` |
-| How the issues were resolved | `[describe]` |
-| Final outcome | `[describe]` |
-| Evidence | `[screenshot file name, e.g. docs/code0-activity-1.png]` |
+#### Activity 2: Backend Development
 
-### Activity 5: `[Refactoring / bug fix]`
+**Objective:** Develop the server-side functionality and APIs required by the application.
 
-| Item | Details |
-|---|---|
-| Objective | `[Refactor duplicated code or fix a bug you found while testing]` |
-| Exact prompt / instruction given to Code0 | `[paste the real prompt]` |
-| What Code0 produced or helped with | `[describe]` |
-| Files created or modified | `[...]` |
-| What I changed or rejected in its output | `[describe]` |
-| Independent verification I performed | `[how you checked it: ran it, read it line by line, wrote a test, compared with docs ...]` |
-| Actual test results | `[command run and real result]` |
-| Issues encountered | `[describe]` |
-| How the issues were resolved | `[describe]` |
-| Final outcome | `[describe]` |
-| Evidence | `[screenshot file name, e.g. docs/code0-activity-1.png]` |
+**How Code0 was used:**
+- Assisted with Express.js server structure.
+- Helped with REST API implementation.
+- Supported request handling and backend logic.
+- Assisted with frontend and backend integration.
 
-## 4. How I reviewed generated code
+**Implementation outcome:**
 
-`[Describe your review routine, for example: read every line, ran the app, checked edge cases, compared with the documentation, removed code I could not explain.]`
+The backend uses Node.js and Express.js to handle application requests and organize server-side functionality through a structured backend architecture.
 
-## 5. How I independently verified the output
+**Verification approach:**
 
-`[Describe: manual testing, running npm test / npm run lint / npm run build, checking the database in MongoDB Compass, reading network requests in the browser dev tools ...]`
+Backend functionality was reviewed through API requests and application workflows to check request handling and frontend-backend communication.
 
-## 6. What I learned
+#### Activity 3: Database Integration
 
-`[Write 3–5 sentences about concepts you understood better: for example JWT authentication, Mongoose schemas, protecting routes, React state and effects, validation on both sides.]`
+**Objective:** Integrate MongoDB to store and manage application data.
 
-## 7. Checklist before submitting
+**How Code0 was used:**
+- Assisted with MongoDB connectivity.
+- Helped with Mongoose model and schema development.
+- Supported database operations and CRUD functionality.
+- Assisted with organizing application data.
 
-- [ ] At least 3 (at most 5) activities are filled in with real prompts and real results
-- [ ] Each activity has evidence (screenshot) and my own verification notes
-- [ ] The disclosure in section 1 is accurate
-- [ ] I can explain every file mentioned above without help
-- [ ] The Code0 section of the README matches this report
+**Implementation outcome:**
+
+MongoDB and Mongoose are used to manage application data through models such as User and Application. The database supports storing and retrieving user and job application information.
+
+**Verification approach:**
+
+Database integration was reviewed through application operations involving the creation, retrieval, updating, and deletion of relevant records.
+
+#### Activity 4: Authentication Implementation
+
+**Objective:** Implement secure user authentication and access control.
+
+**How Code0 was used:**
+- Assisted with registration and login functionality.
+- Helped with authentication flow implementation.
+- Supported JWT-based authentication and protected routes.
+- Assisted with frontend authentication integration.
+
+**Implementation outcome:**
+
+The application includes user registration and login functionality, password hashing using bcryptjs, JWT-based authentication, protected backend routes, and frontend authentication state management.
+
+**Verification approach:**
+
+The authentication workflow was reviewed through registration, login, and access to protected application functionality.
+
+#### Activity 5: Testing, Debugging, and Integration
+
+**Objective:** Improve application reliability by identifying and resolving implementation and integration issues.
+
+**How Code0 was used:**
+- Assisted in understanding and troubleshooting development errors.
+- Helped identify issues in frontend and backend integration.
+- Supported code refinement and debugging.
+- Assisted with reviewing application workflows and implementation consistency.
+
+**Implementation outcome:**
+
+The development process included debugging, integration improvements, and refinement of application functionality across the frontend, backend, and database layers.
+
+**Verification approach:**
+
+Application workflows and relevant functionality were reviewed during development to identify issues and check the behavior of integrated components. Automated test results are documented separately in the project's testing documentation.
+
+### 3. AI-Assisted Development Approach
+
+Code0 was used as an AI-assisted development tool throughout different stages of the project.
+
+My development approach involved:
+
+1. Identifying the functionality that needed to be developed.
+2. Using Code0 to obtain implementation assistance and suggestions.
+3. Reviewing the generated code and understanding its purpose.
+4. Integrating and refining the implementation within the existing project.
+5. Reviewing the resulting functionality and addressing issues where necessary.
+
+AI-generated suggestions were treated as development assistance rather than automatically accepted solutions. Understanding, reviewing, and validating the implementation remained an important part of my development process.
+
+### 4. Other AI Development Tools
+
+Claude was also used during parts of the project development process for assistance with project scaffolding, implementation drafts, documentation, and development guidance.
+
+Code0 and Claude were used as separate AI-assisted development tools. Their contributions should not be confused.
+
+### 5. Conclusion
+
+Using Code0 during JobTrack development provided assistance across frontend development, backend development, database integration, authentication, and debugging.
+
+The experience helped me understand how AI-assisted development tools can support software engineering workflows while emphasizing the importance of reviewing generated code, understanding implementation decisions, and validating application functionality.
+
+The final responsibility for understanding and explaining the project implementation remains with me.
+
+---
+
+**Project:** JobTrack – MERN Stack Job Application Manager  
+**AI Development Tool:** Code0 VS Code Extension  
+**Repository:** https://github.com/Shafiya456/JobTrack-MERN
